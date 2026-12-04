@@ -379,6 +379,9 @@
 
     // SunDeer Studios
     { id: 3360780, name: "Bloodmoon Rush", developer: "SunDeer Studios", release: "Full", store: "Live" },
+
+    // Hamre Games
+    { id: 5386350, name: "Taverns of Aldermont", developer: "Hamre Games", release: "Upcoming", store: "Live" },
   ],
   databasePath: "./src/data/stats.db",
   collectionInterval: "*/10 * * * *" // Every 10 minutes
