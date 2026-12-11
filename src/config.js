@@ -382,6 +382,9 @@
 
     // Hamre Games
     { id: 5386350, name: "Taverns of Aldermont", developer: "Hamre Games", release: "Upcoming", store: "Live" },
+
+    // Epictale Interactive AS
+    { id: 4857810, name: "The Dreamthief", developer: "Epictale Interactive AS", release: "Upcoming", store: "Live" },
   ],
   databasePath: "./src/data/stats.db",
   collectionInterval: "*/10 * * * *" // Every 10 minutes
